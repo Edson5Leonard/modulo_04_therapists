@@ -1,3 +1,6 @@
 [submodule "modulo.7"]
 	path = modulo.7
 	url = https://github.com/CesarMartel/REFLEXOPERU-MODULO-7.git
+[submodule "modulo.2"]
+	path = modulo.2
+	url = https://github.com/PROYECTO-REFLEXO/MODULO2.git
